@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "menu:import": "node scripts/import-menu.mjs",
+    "menu:validate": "node scripts/validate-menu.mjs",
+    "menu:validate:baseline": "node scripts/validate-menu.mjs --baseline"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
