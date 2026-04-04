@@ -1,0 +1,2562 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-04T08:23:30.376Z",
+  "source": {
+    "url": "https://pizzeriadaluca.orderboy.at/online-bestellen",
+    "fetchedAt": "2026-04-04T08:23:30.378Z"
+  },
+  "stats": {
+    "categoryCount": 14,
+    "itemCount": 176,
+    "optionGroupCount": 11
+  },
+  "categories": [
+    {
+      "id": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "name": "Salate",
+      "order": 0,
+      "itemCount": 10,
+      "imageKey": "salads"
+    },
+    {
+      "id": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "name": "Pizza, klein",
+      "order": 1,
+      "itemCount": 45,
+      "imageKey": "pizza-small"
+    },
+    {
+      "id": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "name": "Pizza, groß",
+      "order": 2,
+      "itemCount": 45,
+      "imageKey": "pizza-large"
+    },
+    {
+      "id": "3f386e61-eac2-4328-ae75-a8ef684b349f",
+      "name": "Familien-Pizza",
+      "order": 3,
+      "itemCount": 1,
+      "imageKey": "family-pizza"
+    },
+    {
+      "id": "307f0112-a086-4484-a03d-1461c7607a70",
+      "name": "Kebap",
+      "order": 4,
+      "itemCount": 13,
+      "imageKey": "kebap"
+    },
+    {
+      "id": "c69a35ef-9c8f-439d-9368-a10c688c228b",
+      "name": "Burger",
+      "order": 5,
+      "itemCount": 4,
+      "imageKey": "burger"
+    },
+    {
+      "id": "b40e8889-e1fe-494b-86c5-fe61e58ed216",
+      "name": "Burger Menüs",
+      "order": 6,
+      "itemCount": 4,
+      "imageKey": "burger-menus"
+    },
+    {
+      "id": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "name": "Pasta",
+      "order": 7,
+      "itemCount": 7,
+      "imageKey": "pasta"
+    },
+    {
+      "id": "3b7242f3-da15-468a-9da1-d3fafe7da0cd",
+      "name": "Bosner",
+      "order": 8,
+      "itemCount": 2,
+      "imageKey": "bosner"
+    },
+    {
+      "id": "5baabf47-fd9a-4fab-9bd7-47a19524c8fc",
+      "name": "Kinderpizza",
+      "order": 9,
+      "itemCount": 3,
+      "imageKey": "kids-pizza"
+    },
+    {
+      "id": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "name": "Snacks - Saucen",
+      "order": 10,
+      "itemCount": 14,
+      "imageKey": "snacks"
+    },
+    {
+      "id": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "name": "Desserts",
+      "order": 11,
+      "itemCount": 5,
+      "imageKey": "desserts"
+    },
+    {
+      "id": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "name": "Alkoholfreie Getränke",
+      "order": 12,
+      "itemCount": 20,
+      "imageKey": "soft-drinks"
+    },
+    {
+      "id": "d9f71113-cf5a-4d0a-82fc-dd38a563ed8a",
+      "name": "Alkoholische Getränke",
+      "order": 13,
+      "itemCount": 3,
+      "imageKey": "alcoholic-drinks"
+    }
+  ],
+  "optionGroups": [
+    {
+      "id": "29165c26-e79b-4c37-96d0-066652c89258",
+      "label": "Ihre Extras",
+      "minSelection": 0,
+      "maxSelection": 21,
+      "options": [
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 150
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 100
+        }
+      ]
+    },
+    {
+      "id": "4ff96d66-0745-42a4-a38a-533bb58783e4",
+      "label": "Ihre 1. Zutat",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "77775018-aeaf-40fd-aebe-db0f6f15b640",
+      "label": "Ihre 2. Zutat",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "ohne weitere Zutat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "0b05b53a-06db-4082-bf35-a65f55ca98d6",
+      "label": "Ihre 3. Zutat",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "ohne weitere Zutat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "e7563475-fc0a-4810-a9f1-24553f69b244",
+      "label": "Ihre 4. Zutat",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "ohne weitere Zutat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "36a132e4-4cbb-493c-81f8-826839f2dcac",
+      "label": "Ihre 5. Zutat",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "ohne weitere Zutat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "2727c247-4dd3-42c3-92be-194950950cee",
+      "label": "Ihre Extras",
+      "minSelection": 0,
+      "maxSelection": 21,
+      "options": [
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Schinken",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Thunfisch",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Speck",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Gorgonzola",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Champignons",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Kebapfleisch",
+          "priceDeltaCents": 90
+        },
+        {
+          "name": "mit Käse",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Zwiebeln",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Artischocken",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Salami",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Mozzarella",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Sardellen",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Paprika",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Ei",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Kebapsauce",
+          "priceDeltaCents": 100
+        },
+        {
+          "name": "mit Spinat",
+          "priceDeltaCents": 80
+        },
+        {
+          "name": "mit Pfefferoni",
+          "priceDeltaCents": 80
+        }
+      ]
+    },
+    {
+      "id": "7c0f4fff-8be5-4be4-a8ca-d296138bfc80",
+      "label": "Ihre Extras",
+      "minSelection": 0,
+      "maxSelection": 6,
+      "options": [
+        {
+          "name": "mit Ananas",
+          "priceDeltaCents": 50
+        },
+        {
+          "name": "mit Ei, gekocht",
+          "priceDeltaCents": 50
+        },
+        {
+          "name": "mit Mais",
+          "priceDeltaCents": 50
+        },
+        {
+          "name": "mit Oliven",
+          "priceDeltaCents": 50
+        },
+        {
+          "name": "mit Schafskäse",
+          "priceDeltaCents": 50
+        },
+        {
+          "name": "mit Kebapfleisch, extra",
+          "priceDeltaCents": 90
+        }
+      ]
+    },
+    {
+      "id": "bf32f676-62a5-45fd-8214-93c6699bfdc2",
+      "label": "Ihr Getränk",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "Sprite 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Ayran 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Eistee 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Almdudler 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Mezzo Mix 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Coca-Cola 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Fanta Orange 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Red Bull Energy Drink, 250ml",
+          "priceDeltaCents": 390
+        },
+        {
+          "name": "ohne Getränk",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "892cee01-c1ac-456c-a04c-888b278cc4b6",
+      "label": "Ihre Beilage",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "mit Pommes frites",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "mit Reis",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "ohne Beilage",
+          "priceDeltaCents": 0
+        }
+      ]
+    },
+    {
+      "id": "fb3da383-b2d3-4e93-8932-a86482dcc21c",
+      "label": "Ihr Getränk",
+      "minSelection": 1,
+      "maxSelection": 1,
+      "options": [
+        {
+          "name": "Ayran 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Almdudler 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Eistee 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Coca-Cola 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Mezzo Mix 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Fanta Orange 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "Sprite 0,33l",
+          "priceDeltaCents": 0
+        },
+        {
+          "name": "ohne Getränk",
+          "priceDeltaCents": 0
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "itemNo": 1,
+      "name": "Salat Capricciosa",
+      "ingredients": "gemischter Salat mit gekochtem Ei und Schinken",
+      "priceCents": 770,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 2,
+      "name": "Bauernsalat",
+      "ingredients": "gemischter Salat mit Speck und Schafskäse",
+      "priceCents": 890,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 3,
+      "name": "Salat Fitness",
+      "ingredients": "mit Putenstreifen, Tomaten, Mais, Paprika, Zwiebeln und frischem Eisbergsalat",
+      "priceCents": 990,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 4,
+      "name": "Chicken Salat",
+      "ingredients": "mit Hühnerstreifen, grünem Salat, Gurken, Tomaten und Joghurt-Dressing",
+      "priceCents": 990,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 5,
+      "name": "Griechischer Bauernsalat",
+      "ingredients": "gemischter Salat mit Schafskäse und Oliven",
+      "priceCents": 670,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 6,
+      "name": "Salat da Luca",
+      "ingredients": "gemischter Salat mit Kebapfleisch",
+      "priceCents": 1090,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 7,
+      "name": "Gemischter Salat",
+      "ingredients": "frischer Eisbergsalat mit Tomaten, Zwiebeln, Gurken, Paprika und Mais",
+      "priceCents": 550,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 8,
+      "name": "Salat Hawaii",
+      "ingredients": "mit Schinken, Ananas frischem Eisbergsalat, Tomaten, Zwiebeln, Gurken, Paprika und Mais",
+      "priceCents": 870,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 9,
+      "name": "Salat Thunfisch",
+      "ingredients": "gemischter Salat mit Thunfisch",
+      "priceCents": 870,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 10,
+      "name": "Tzatziki",
+      "ingredients": "",
+      "priceCents": 490,
+      "categoryId": "1334ab73-91a4-4cfe-a72e-248da7c4b624",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 11,
+      "name": "Pizza Margherita",
+      "ingredients": "",
+      "priceCents": 950,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 12,
+      "name": "Pizza al Funghi",
+      "ingredients": "mit Champignons",
+      "priceCents": 1050,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 13,
+      "name": "Pizza Cipolla",
+      "ingredients": "mit Zwiebeln",
+      "priceCents": 1000,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 14,
+      "name": "Pizza Cardinale",
+      "ingredients": "mit Schinken",
+      "priceCents": 1000,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 15,
+      "name": "Pizza Salami",
+      "ingredients": "",
+      "priceCents": 1000,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 16,
+      "name": "Pizza al Tonno",
+      "ingredients": "mit Thunfisch und Zwiebeln",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 17,
+      "name": "Pizza Italiano",
+      "ingredients": "mit Salami und Mais",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 18,
+      "name": "Pizza Napoli",
+      "ingredients": "mit Salami und Champignons",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 19,
+      "name": "Pizza Tivoli",
+      "ingredients": "mit Salami und gekochtem Ei",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 20,
+      "name": "Calzone",
+      "ingredients": "gefüllte Teigtasche mit Schinken, Salami und Champignons",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 21,
+      "name": "Pizza Bari",
+      "ingredients": "mit Salami und milder Pfefferoni",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 22,
+      "name": "Pizza Treviso",
+      "ingredients": "mit Schinken und Champignons",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 23,
+      "name": "Pizza Firenze",
+      "ingredients": "mit Schinken und Mais",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 24,
+      "name": "Pizza Hawaii",
+      "ingredients": "mit Schinken und Ananas",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 25,
+      "name": "Pizza Milano",
+      "ingredients": "mit Salami und Zwiebeln",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 26,
+      "name": "Pizza Monopoli",
+      "ingredients": "mit Schinken und gekochtem Ei",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 27,
+      "name": "Pizza Marina",
+      "ingredients": "mit Schinken und Zwiebeln",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 28,
+      "name": "Pizza Diavolo (scharf)",
+      "ingredients": "mit Schinken, scharfer Pfefferoni und Champignons",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 29,
+      "name": "Pizza Diavolo Spezial (scharf)",
+      "ingredients": "mit Salami scharfer Pfefferoni und Zwiebeln",
+      "priceCents": 1100,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 30,
+      "name": "Pizza Giovanni (scharf)",
+      "ingredients": "mit Schinken, Speck, Knoblauch, Tabasco, scharfer Pfefferoni und Zwiebeln",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 31,
+      "name": "Pizza Quattro Fomaggi",
+      "ingredients": "mit 4 Käsesorten",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 32,
+      "name": "Pizza Quattro Stagioni",
+      "ingredients": "mit Schinken, Champignons und Artischocken",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 33,
+      "name": "Pizza Venezia",
+      "ingredients": "mit Salami Schinken, Champignons und Artischocken",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 34,
+      "name": "Pizza Lovorno",
+      "ingredients": "mit Torino Speck, milder Pfefferoni und Knoblauch",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 35,
+      "name": "Pizza Torino",
+      "ingredients": "mit Salami Schinken und Speck",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 36,
+      "name": "Pizza Capricciosa",
+      "ingredients": "mit Schinken, Oliven, Champignons, Artischocken und Sardellen",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 37,
+      "name": "Pizza Rusticana",
+      "ingredients": "mit Champignons, Speck, Artischocken und Knoblauch",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 38,
+      "name": "Pizza Provenciale",
+      "ingredients": "mit Schinken, Speck, Mais und milder Pfefferoni",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 39,
+      "name": "Pizza Roberto di Mafia",
+      "ingredients": "mit Schinken, Salami Champignons, Mais, Knoblauch und scharfer Pfefferoni",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 40,
+      "name": "Gemischte Pizza",
+      "ingredients": "mit Schinken, Salami, Champignons, Zwiebeln und Sardellen",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 41,
+      "name": "Pizza Palermo",
+      "ingredients": "mit Schinken, Speck, Mais, Spiegelei und Zwiebeln",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 42,
+      "name": "Pizza Frutti di Mare",
+      "ingredients": "mit Meeresfrüchten, Thunfisch und Knoblauch",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 43,
+      "name": "Pizza Spinaci",
+      "ingredients": "mit Spinat, Schafkäse und Champignons",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 44,
+      "name": "Pizza Kebap",
+      "ingredients": "mit Kebapfleisch und Zwiebeln",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 45,
+      "name": "Pizza Bella Italia",
+      "ingredients": "mit Schinken, Salami, Kebapfleisch, Mais, Paprika und Zwiebeln",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 46,
+      "name": "Haus-Pizza",
+      "ingredients": "mit Schinken, Zwiebeln, Kebabfleisch und milder Pfefferoni",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 47,
+      "name": "Pizza Bindermichl",
+      "ingredients": "mit Champignons, Zwiebeln, Gorgonzola, Speck und Spiegelei",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 48,
+      "name": "Pizza Alberto (scharf)",
+      "ingredients": "mit Salami, Speck, Mais und scharfer Pfefferoni",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 49,
+      "name": "Pizza Alverado",
+      "ingredients": "mit Schinken, Thunfisch, Salami und Sardellen",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 50,
+      "name": "Pizza Della Casa",
+      "ingredients": "mit Champignons, Mais, Paprika, Tomatenscheiben und Spiegelei",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 51,
+      "name": "Pizza Dila",
+      "ingredients": "mit Kebapfleisch, Eisbergsalat und Joghurtsauce",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 52,
+      "name": "Pizza Sivan",
+      "ingredients": "mit Zwiebeln, Tomatenscheiben und Mais",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 53,
+      "name": "Pizza Mexikana",
+      "ingredients": "mit Tomaten, Mozzarella, Salami Tabasco, Mais und scharfer Pfefferoni",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 54,
+      "name": "Pizza Sucuk",
+      "ingredients": "mit Knoblauchwurst",
+      "priceCents": 1140,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 55,
+      "name": "Wunsch-Pizza",
+      "ingredients": "mit 5 Zutaten nach Wahl",
+      "priceCents": 1340,
+      "categoryId": "81b15134-b2fa-4fd9-abd4-b658056fa53c",
+      "optionGroupIds": [
+        "4ff96d66-0745-42a4-a38a-533bb58783e4",
+        "77775018-aeaf-40fd-aebe-db0f6f15b640",
+        "0b05b53a-06db-4082-bf35-a65f55ca98d6",
+        "e7563475-fc0a-4810-a9f1-24553f69b244",
+        "36a132e4-4cbb-493c-81f8-826839f2dcac",
+        "2727c247-4dd3-42c3-92be-194950950cee"
+      ]
+    },
+    {
+      "itemNo": 56,
+      "name": "Pizza Margherita",
+      "ingredients": "",
+      "priceCents": 1190,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 57,
+      "name": "Pizza al Funghi",
+      "ingredients": "mit Champignons",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 58,
+      "name": "Pizza Cipolla",
+      "ingredients": "mit Zwiebeln",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 59,
+      "name": "Pizza Salami",
+      "ingredients": "",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 60,
+      "name": "Pizza Cardinale",
+      "ingredients": "mit Schinken",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 61,
+      "name": "Pizza al Tonno",
+      "ingredients": "mit Thunfisch und Zwiebeln",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 62,
+      "name": "Pizza Italiano",
+      "ingredients": "mit Salami und Mais",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 63,
+      "name": "Pizza Napoli",
+      "ingredients": "mit Salami und Champignons",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 64,
+      "name": "Pizza Tivoli",
+      "ingredients": "mit Salami und gekochtem Ei",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 65,
+      "name": "Calzone",
+      "ingredients": "gefüllte Teigtasche mit Schinken, Salami und Champignons",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 66,
+      "name": "Pizza Bari",
+      "ingredients": "mit Salami und milder Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 67,
+      "name": "Pizza Treviso",
+      "ingredients": "mit Schinken und Champignons",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 68,
+      "name": "Pizza Firenze",
+      "ingredients": "mit Schinken und Mais",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 69,
+      "name": "Pizza Hawaii",
+      "ingredients": "mit Schinken und Ananas",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 70,
+      "name": "Pizza Milano",
+      "ingredients": "mit Salami und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 71,
+      "name": "Pizza Monopoli",
+      "ingredients": "mit Schinken und gekochtem Ei",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 72,
+      "name": "Pizza Marina",
+      "ingredients": "mit Schinken und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 73,
+      "name": "Pizza Diavolo (scharf)",
+      "ingredients": "mit Schinken, scharfer Pfefferoni und Champignons",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 74,
+      "name": "Pizza Diavolo Spezial (scharf)",
+      "ingredients": "mit Salami scharfer Pfefferoni und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 75,
+      "name": "Pizza Giovanni (scharf)",
+      "ingredients": "mit Schinken, Speck, Knoblauch, Tabasco, scharfer Pfefferoni und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 76,
+      "name": "Pizza Quattro Fomaggi",
+      "ingredients": "mit 4 Käsesorten",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 77,
+      "name": "Pizza Quattro Stagioni",
+      "ingredients": "mit Schinken, Champignons und Artischocken",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 78,
+      "name": "Pizza Venezia",
+      "ingredients": "mit Salami Schinken, Champignons und Artischocken",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 79,
+      "name": "Pizza Lovorno",
+      "ingredients": "mit Torino Speck, milder Pfefferoni und Knoblauch",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 80,
+      "name": "Pizza Torino",
+      "ingredients": "mit Salami Schinken und Speck",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 81,
+      "name": "Pizza Capricciosa",
+      "ingredients": "mit Schinken, Oliven, Champignons, Artischocken und Sardellen",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 82,
+      "name": "Pizza Rusticana",
+      "ingredients": "mit Champignons, Speck, Artischocken und Knoblauch",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 83,
+      "name": "Pizza Provenciale",
+      "ingredients": "mit Schinken, Speck, Mais und milder Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 84,
+      "name": "Pizza Roberto di Mafia",
+      "ingredients": "mit Schinken, Salami Champignons, Mais, Knoblauch und scharfer Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 85,
+      "name": "Gemischte Pizza",
+      "ingredients": "mit Schinken, Salami, Champignons, Zwiebeln und Sardellen",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 86,
+      "name": "Pizza Palermo",
+      "ingredients": "mit Schinken, Speck, Mais, Spiegelei und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 87,
+      "name": "Pizza Frutti di Mare",
+      "ingredients": "mit Meeresfrüchten, Thunfisch und Knoblauch",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 88,
+      "name": "Pizza Spinaci",
+      "ingredients": "mit Spinat, Schafkäse und Champignons",
+      "priceCents": 1240,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 89,
+      "name": "Pizza Kebap",
+      "ingredients": "mit Kebapfleisch und Zwiebeln",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 90,
+      "name": "Pizza Bella Italia",
+      "ingredients": "mit Schinken, Salami, Kebapfleisch, Mais, Paprika und Zwiebeln",
+      "priceCents": 1340,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 91,
+      "name": "Haus-Pizza",
+      "ingredients": "mit Schinken, Zwiebeln, Kebabfleisch und milder Pfefferoni",
+      "priceCents": 1340,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 92,
+      "name": "Pizza Bindermichl",
+      "ingredients": "mit Champignons, Zwiebeln, Gorgonzola, Speck und Spiegelei",
+      "priceCents": 1340,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 93,
+      "name": "Pizza Alberto (scharf)",
+      "ingredients": "mit Salami, Speck, Mais und scharfer Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 94,
+      "name": "Pizza Alverado",
+      "ingredients": "mit Schinken, Thunfisch, Salami und Sardellen",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 95,
+      "name": "Pizza Della Casa",
+      "ingredients": "mit Champignons, Mais, Paprika, Tomatenscheiben und Spiegelei",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 96,
+      "name": "Pizza Dila",
+      "ingredients": "mit Kebapfleisch, Eisbergsalat und Joghurtsauce",
+      "priceCents": 1340,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 97,
+      "name": "Pizza Sivan",
+      "ingredients": "mit Zwiebeln, Tomatenscheiben und Mais",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 98,
+      "name": "Pizza Mexikana",
+      "ingredients": "mit Tomaten, Mozzarella, Salami Tabasco, Mais und scharfer Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 99,
+      "name": "Pizza Sucuk",
+      "ingredients": "mit Knoblauchwurst",
+      "priceCents": 1140,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 100,
+      "name": "Wunsch-Pizza",
+      "ingredients": "mit 5 Zutaten nach Wahl",
+      "priceCents": 1340,
+      "categoryId": "a48c4a06-e248-4046-b987-df193ce7ecb5",
+      "optionGroupIds": [
+        "4ff96d66-0745-42a4-a38a-533bb58783e4",
+        "77775018-aeaf-40fd-aebe-db0f6f15b640",
+        "0b05b53a-06db-4082-bf35-a65f55ca98d6",
+        "e7563475-fc0a-4810-a9f1-24553f69b244",
+        "36a132e4-4cbb-493c-81f8-826839f2dcac",
+        "2727c247-4dd3-42c3-92be-194950950cee"
+      ]
+    },
+    {
+      "itemNo": 101,
+      "name": "Familien-Pizza da Luca",
+      "ingredients": "mit 5 Zutaten nach Wahl",
+      "priceCents": 1990,
+      "categoryId": "3f386e61-eac2-4328-ae75-a8ef684b349f",
+      "optionGroupIds": [
+        "4ff96d66-0745-42a4-a38a-533bb58783e4",
+        "77775018-aeaf-40fd-aebe-db0f6f15b640",
+        "0b05b53a-06db-4082-bf35-a65f55ca98d6",
+        "e7563475-fc0a-4810-a9f1-24553f69b244",
+        "36a132e4-4cbb-493c-81f8-826839f2dcac",
+        "2727c247-4dd3-42c3-92be-194950950cee"
+      ]
+    },
+    {
+      "itemNo": 102,
+      "name": "Dürüm",
+      "ingredients": "",
+      "priceCents": 750,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 103,
+      "name": "Dürüm Menü",
+      "ingredients": "",
+      "priceCents": 1390,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80",
+        "bf32f676-62a5-45fd-8214-93c6699bfdc2"
+      ]
+    },
+    {
+      "itemNo": 104,
+      "name": "Dürüm mit Schafkäse",
+      "ingredients": "",
+      "priceCents": 800,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 105,
+      "name": "Kebap",
+      "ingredients": "",
+      "priceCents": 700,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80",
+        "bf32f676-62a5-45fd-8214-93c6699bfdc2"
+      ]
+    },
+    {
+      "itemNo": 106,
+      "name": "Kebap Menü",
+      "ingredients": "",
+      "priceCents": 1350,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80",
+        "bf32f676-62a5-45fd-8214-93c6699bfdc2"
+      ]
+    },
+    {
+      "itemNo": 107,
+      "name": "Keb Salon",
+      "ingredients": "mit Kebapfleisch, Pommes frites und Pizzakäse",
+      "priceCents": 1100,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 108,
+      "name": "Kebap-Nudel-Box",
+      "ingredients": "mit Kebapfleisch, Nudeln, Mix-Gemüse und Kebapsauce",
+      "priceCents": 1190,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 109,
+      "name": "Kebap-Box",
+      "ingredients": "mit Kebapfleisch und einer Beilage nach Wahl",
+      "priceCents": 990,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 110,
+      "name": "Kebap mit Schafskäse",
+      "ingredients": "",
+      "priceCents": 750,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 111,
+      "name": "Kebap-Teller",
+      "ingredients": "mit einer Beilage nach Wahl",
+      "priceCents": 1390,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "892cee01-c1ac-456c-a04c-888b278cc4b6",
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 112,
+      "name": "Dürüm (vegetarisch)",
+      "ingredients": "",
+      "priceCents": 650,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 113,
+      "name": "Falafel Sandwich",
+      "ingredients": "",
+      "priceCents": 650,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 114,
+      "name": "Falafel Dürüm",
+      "ingredients": "",
+      "priceCents": 750,
+      "categoryId": "307f0112-a086-4484-a03d-1461c7607a70",
+      "optionGroupIds": [
+        "7c0f4fff-8be5-4be4-a8ca-d296138bfc80"
+      ]
+    },
+    {
+      "itemNo": 115,
+      "name": "Cheeseburger",
+      "ingredients": "",
+      "priceCents": 1090,
+      "categoryId": "c69a35ef-9c8f-439d-9368-a10c688c228b",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 116,
+      "name": "Burger da Luca",
+      "ingredients": "mit Tomaten, Zwiebeln, Mais, Ei, Salat und Ketchup",
+      "priceCents": 1290,
+      "categoryId": "c69a35ef-9c8f-439d-9368-a10c688c228b",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 117,
+      "name": "Hamburger",
+      "ingredients": "",
+      "priceCents": 1090,
+      "categoryId": "c69a35ef-9c8f-439d-9368-a10c688c228b",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 118,
+      "name": "Mexican Cheeseburger",
+      "ingredients": "mit Speck, Salat Tomaten, Zwiebeln, Tex-Mex-Sauce und Jalapenos",
+      "priceCents": 1290,
+      "categoryId": "c69a35ef-9c8f-439d-9368-a10c688c228b",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 119,
+      "name": "Cheeseburger Menü",
+      "ingredients": "1 Cheeseburger Pommes frites 1 alkoholfreies Getränk 0,33l",
+      "priceCents": 1590,
+      "categoryId": "b40e8889-e1fe-494b-86c5-fe61e58ed216",
+      "optionGroupIds": [
+        "fb3da383-b2d3-4e93-8932-a86482dcc21c"
+      ]
+    },
+    {
+      "itemNo": 120,
+      "name": "Burger da Luca Menü",
+      "ingredients": "1 Burger da Luca pommes frites 1 alkoholfreies Getränk 0,33",
+      "priceCents": 1590,
+      "categoryId": "b40e8889-e1fe-494b-86c5-fe61e58ed216",
+      "optionGroupIds": [
+        "fb3da383-b2d3-4e93-8932-a86482dcc21c"
+      ]
+    },
+    {
+      "itemNo": 121,
+      "name": "Hamburger Menü",
+      "ingredients": "1 Hamburger pommes frites 1 alkoholfreies Getränk 0,33",
+      "priceCents": 1590,
+      "categoryId": "b40e8889-e1fe-494b-86c5-fe61e58ed216",
+      "optionGroupIds": [
+        "fb3da383-b2d3-4e93-8932-a86482dcc21c"
+      ]
+    },
+    {
+      "itemNo": 122,
+      "name": "Mexican Burger Menü",
+      "ingredients": "1 Mexican Cheeseburger pommes frites 1 alkoholfreies Getränk 0,33",
+      "priceCents": 1590,
+      "categoryId": "b40e8889-e1fe-494b-86c5-fe61e58ed216",
+      "optionGroupIds": [
+        "fb3da383-b2d3-4e93-8932-a86482dcc21c"
+      ]
+    },
+    {
+      "itemNo": 123,
+      "name": "Spaghetti Carbonara",
+      "ingredients": "mit Schinken und Cremesauce",
+      "priceCents": 1190,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 124,
+      "name": "Spaghetti Arrabbiata (scharf)",
+      "ingredients": "mit Tomatensauce und scharfer Pfefferoni",
+      "priceCents": 1290,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 125,
+      "name": "Spaghetti Gorgonzola",
+      "ingredients": "mit Gorgonzola und Cremesauce",
+      "priceCents": 1290,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 126,
+      "name": "Spaghetti Tonno",
+      "ingredients": "mit Tomatensauce, Zwiebeln und Thunfisch",
+      "priceCents": 1290,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 127,
+      "name": "Penne con Pollo",
+      "ingredients": "mit Hühnerfleisch und Cremesauce",
+      "priceCents": 1290,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 128,
+      "name": "Nudel-Box",
+      "ingredients": "mit Kebapfleisch",
+      "priceCents": 990,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 129,
+      "name": "Lasagne Bolognese",
+      "ingredients": "",
+      "priceCents": 1290,
+      "categoryId": "3882e5f7-be66-4568-a1dd-d720596a6c2c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 130,
+      "name": "Bosner (klein)",
+      "ingredients": "",
+      "priceCents": 690,
+      "categoryId": "3b7242f3-da15-468a-9da1-d3fafe7da0cd",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 131,
+      "name": "Bosner Spezial",
+      "ingredients": "mit Speck und Käse",
+      "priceCents": 790,
+      "categoryId": "3b7242f3-da15-468a-9da1-d3fafe7da0cd",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 132,
+      "name": "Kinderpizza Margherita",
+      "ingredients": "",
+      "priceCents": 650,
+      "categoryId": "5baabf47-fd9a-4fab-9bd7-47a19524c8fc",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 133,
+      "name": "Kinderpizza Salami",
+      "ingredients": "",
+      "priceCents": 700,
+      "categoryId": "5baabf47-fd9a-4fab-9bd7-47a19524c8fc",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 134,
+      "name": "Kinderpizza Schinken",
+      "ingredients": "",
+      "priceCents": 700,
+      "categoryId": "5baabf47-fd9a-4fab-9bd7-47a19524c8fc",
+      "optionGroupIds": [
+        "29165c26-e79b-4c37-96d0-066652c89258"
+      ]
+    },
+    {
+      "itemNo": 135,
+      "name": "Fladenbrot",
+      "ingredients": "",
+      "priceCents": 150,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 136,
+      "name": "Chicken-Nuggets (7 Stück)",
+      "ingredients": "mit Pommes frites",
+      "priceCents": 700,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 137,
+      "name": "Chicken-Wings (7 Stück)",
+      "ingredients": "mit Pommes frites",
+      "priceCents": 990,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 138,
+      "name": "Kebapfleisch (klein)",
+      "ingredients": "",
+      "priceCents": 600,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 139,
+      "name": "Kebapfleisch (groß)",
+      "ingredients": "",
+      "priceCents": 1200,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 140,
+      "name": "Pommes frites",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 141,
+      "name": "Reis",
+      "ingredients": "",
+      "priceCents": 200,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 142,
+      "name": "Kebapsauce",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 143,
+      "name": "Ketchup",
+      "ingredients": "",
+      "priceCents": 50,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 144,
+      "name": "Mayonnaise",
+      "ingredients": "",
+      "priceCents": 50,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 145,
+      "name": "Omelett",
+      "ingredients": "mit Sucuk und Ei",
+      "priceCents": 690,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 146,
+      "name": "Puten Cordon Bleu",
+      "ingredients": "mit Salat und Pommes frites",
+      "priceCents": 1100,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 147,
+      "name": "Putenschnitzel",
+      "ingredients": "mit Salat und Pommes frites",
+      "priceCents": 990,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 148,
+      "name": "Schnitzelburger",
+      "ingredients": "mit Ketchup und Eisbergsalat",
+      "priceCents": 690,
+      "categoryId": "dc479440-2ed1-4d05-913d-2a355c806b3e",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 149,
+      "name": "Tiramisu",
+      "ingredients": "",
+      "priceCents": 590,
+      "categoryId": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 150,
+      "name": "Mohr im Hemd",
+      "ingredients": "",
+      "priceCents": 590,
+      "categoryId": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 151,
+      "name": "Nusspalatschinken (2 Stück)",
+      "ingredients": "",
+      "priceCents": 590,
+      "categoryId": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 152,
+      "name": "Topfenpalatschinken (2 Stück)",
+      "ingredients": "",
+      "priceCents": 590,
+      "categoryId": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 153,
+      "name": "Nougat palatschinken 2 Stück",
+      "ingredients": "Mit Schokoladesauce",
+      "priceCents": 590,
+      "categoryId": "08bb9f8f-afaf-4816-8201-17e30f7ab39c",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 154,
+      "name": "Coca-Cola Regular - Can 330ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 155,
+      "name": "Coca-Cola Regular - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 156,
+      "name": "Fanta Orange - Can 330ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 157,
+      "name": "Fanta Orange - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 158,
+      "name": "Coca-Cola Light - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 159,
+      "name": "Coca-Cola Zero - CAN 330ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 160,
+      "name": "Coca-Cola Zero - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 161,
+      "name": "Sprite - Can 330ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 162,
+      "name": "Sprite - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 163,
+      "name": "Mezzo Mix - CAN 330ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 164,
+      "name": "Mezzo Mix - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 165,
+      "name": "Römerquelle prickelnd - PET 500ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 166,
+      "name": "Römerquelle still - PET 500ml",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 167,
+      "name": "Ayran 0,33l",
+      "ingredients": "",
+      "priceCents": 250,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 168,
+      "name": "Eistee 0,33l",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 169,
+      "name": "Eistee 0,5l",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 170,
+      "name": "Mineralwasser 0,5l",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 171,
+      "name": "Red Bull Energy Drink, 250ml",
+      "ingredients": "\" Eine 250-ml Dose Red Bull Energy Drink. RED BULL VERLEIHT FLÜÜÜGEL Die einzigartige Formel von Red Bull Energy Drink aus hochwertigen Zutaten: Koffein, Taurin, B-Vitamine, Zucker, Wasser. Red Bull Dosen besteh en aus 100 % recycelbarem Aluminium. Belebt Geist und Körper.® \"",
+      "priceCents": 390,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 172,
+      "name": "FuzeTea Pfirsich-Hibiskus - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 173,
+      "name": "FuzeTea Zitrone-Zitronengras - PET 500ml",
+      "ingredients": "",
+      "priceCents": 350,
+      "categoryId": "b6b00581-51cf-42f8-8006-b79b104480a3",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 174,
+      "name": "Zipfer Bier 0,5l",
+      "ingredients": "",
+      "priceCents": 300,
+      "categoryId": "d9f71113-cf5a-4d0a-82fc-dd38a563ed8a",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 175,
+      "name": "Rotwein 1,0l",
+      "ingredients": "",
+      "priceCents": 1390,
+      "categoryId": "d9f71113-cf5a-4d0a-82fc-dd38a563ed8a",
+      "optionGroupIds": []
+    },
+    {
+      "itemNo": 176,
+      "name": "Weißwein 1,0l",
+      "ingredients": "",
+      "priceCents": 1390,
+      "categoryId": "d9f71113-cf5a-4d0a-82fc-dd38a563ed8a",
+      "optionGroupIds": []
+    }
+  ]
+}
