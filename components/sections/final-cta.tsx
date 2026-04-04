@@ -27,9 +27,9 @@ export function FinalCTA() {
             asChild
             className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10"
           >
-            <a href="tel:+43123456789" className="flex items-center gap-2">
+            <a href="tel:+43732330104" className="flex items-center gap-2">
               <Phone className="h-5 w-5" />
-              <span>+43 123 456 789</span>
+              <span>0732 330104</span>
             </a>
           </Button>
         </div>

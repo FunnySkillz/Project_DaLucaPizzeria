@@ -57,15 +57,15 @@ export function Footer() {
             </h4>
             <div className="flex flex-col gap-3">
               <a 
-                href="tel:+43123456789" 
+                href="tel:+43732330104" 
                 className="flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 <Phone className="h-4 w-4 text-primary" />
-                +43 123 456 789
+                0732 330104
               </a>
               <div className="flex items-start gap-2 text-sm text-muted-foreground">
                 <MapPin className="mt-0.5 h-4 w-4 text-primary" />
-                <span>Hauptplatz 12, 4020 Linz</span>
+                <span>Werndlstrasse 21, 4020 Linz</span>
               </div>
               <div className="flex items-start gap-2 text-sm text-muted-foreground">
                 <Clock className="mt-0.5 h-4 w-4 text-primary" />

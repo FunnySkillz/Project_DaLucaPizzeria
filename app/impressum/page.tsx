@@ -22,7 +22,7 @@ export default function ImpressumPage() {
                   Impressum & AGB
                 </h1>
                 <p className="text-muted-foreground">
-                  Rechtliche Informationen der Pizzeria Da Luca Linz.
+                  Rechtliche Informationen der Pizzeria Da Luca.
                 </p>
               </div>
 
@@ -36,7 +36,7 @@ export default function ImpressumPage() {
                       Für den Inhalt verantwortlich:
                     </span>
                     <br />
-                    Pizzeria Da Luca Linz
+                    Pizzeria Da Luca
                   </p>
                   <p>
                     <span className="font-semibold text-foreground">

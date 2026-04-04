@@ -49,7 +49,7 @@ export function Header() {
           {/* Desktop CTAs */}
           <div className="hidden items-center gap-3 md:flex">
             <Button variant="outline" size="sm" asChild>
-              <a href="tel:+43123456789" className="flex items-center gap-2">
+              <a href="tel:+43732330104" className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
                 <span>Anrufen</span>
               </a>
@@ -103,7 +103,7 @@ export function Header() {
               </Link>
               <div className="flex flex-col gap-2 border-t border-border pt-4">
                 <Button variant="outline" size="sm" asChild className="w-full">
-                  <a href="tel:+43123456789" className="flex items-center justify-center gap-2">
+                  <a href="tel:+43732330104" className="flex items-center justify-center gap-2">
                     <Phone className="h-4 w-4" />
                     <span>Anrufen</span>
                   </a>

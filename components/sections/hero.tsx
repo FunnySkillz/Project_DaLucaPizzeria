@@ -33,7 +33,7 @@ export function HeroSection() {
               <Link href="/menu">Jetzt bestellen</Link>
             </Button>
             <Button variant="outline" size="lg" asChild>
-              <a href="tel:+43123456789" className="flex items-center gap-2">
+              <a href="tel:+43732330104" className="flex items-center gap-2">
                 <Phone className="h-5 w-5" />
                 <span>Anrufen</span>
               </a>
