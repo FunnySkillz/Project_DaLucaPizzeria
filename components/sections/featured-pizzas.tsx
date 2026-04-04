@@ -1,6 +1,4 @@
 import Image from "next/image"
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
 
 const featuredPizzas = [
   {
@@ -71,12 +69,6 @@ export function FeaturedPizzas() {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className="text-center mt-10">
-          <Button variant="outline" size="lg" asChild>
-            <Link href="/menu">Zur Speisekarte</Link>
-          </Button>
         </div>
       </div>
     </section>

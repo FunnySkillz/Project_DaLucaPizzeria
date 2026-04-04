@@ -7,7 +7,6 @@ import { MenuPreview } from "@/components/sections/menu-preview"
 import { WhyDaLuca } from "@/components/sections/why-da-luca"
 import { DeliveryInfo } from "@/components/sections/delivery-info"
 import { Testimonials } from "@/components/sections/testimonials"
-import { Gallery } from "@/components/sections/gallery"
 import { FinalCTA } from "@/components/sections/final-cta"
 
 export default function HomePage() {
@@ -21,7 +20,6 @@ export default function HomePage() {
         <WhyDaLuca />
         <DeliveryInfo />
         <Testimonials />
-        <Gallery />
         <FinalCTA />
       </main>
       <Footer />
