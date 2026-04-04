@@ -8,9 +8,9 @@ interface LogoProps {
 
 export function Logo({ className = "", size = "md", showTagline = false }: LogoProps) {
   const sizes = {
-    sm: { width: 120, height: 40 },
-    md: { width: 150, height: 50 },
-    lg: { width: 210, height: 70 },
+    sm: { width: 72, height: 48 },
+    md: { width: 96, height: 64 },
+    lg: { width: 120, height: 80 },
   }
 
   const { width, height } = sizes[size]
@@ -22,7 +22,7 @@ export function Logo({ className = "", size = "md", showTagline = false }: LogoP
         alt="Pizzeria Da Luca Logo"
         width={width}
         height={height}
-        className="h-auto w-auto object-contain"
+        className="object-contain"
       />
 
       {showTagline && (
