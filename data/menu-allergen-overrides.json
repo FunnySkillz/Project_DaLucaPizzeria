@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "standDerQuelle": "Oktober 2014 (WKO-Folder, manuelle/halbautomatische Zuordnung)",
+  "reviewedOn": "2026-04-04",
+  "items": [
+    {
+      "itemNo": 1,
+      "allergenCodes": [
+        "C"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 2,
+      "allergenCodes": [
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 3,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 4,
+      "allergenCodes": [
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 5,
+      "allergenCodes": [
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 6,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 7,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 8,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 9,
+      "allergenCodes": [
+        "D"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 10,
+      "allergenCodes": [
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 11,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 12,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 13,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 14,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 15,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 16,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 17,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 18,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 19,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 20,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 21,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 22,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 23,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 24,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 25,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 26,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 27,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 28,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 29,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 30,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 31,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 32,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 33,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 34,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 35,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 36,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 37,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 38,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 39,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 40,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 41,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 42,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G",
+        "R"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 43,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 44,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 45,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 46,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 47,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 48,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 49,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 50,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 51,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 52,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 53,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 54,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 55,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 56,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 57,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 58,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 59,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 60,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 61,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 62,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 63,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 64,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 65,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 66,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 67,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 68,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 69,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 70,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 71,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 72,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 73,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 74,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 75,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 76,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 77,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 78,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 79,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 80,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 81,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 82,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 83,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 84,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 85,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 86,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 87,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G",
+        "R"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 88,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 89,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 90,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 91,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 92,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 93,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 94,
+      "allergenCodes": [
+        "A",
+        "D",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 95,
+      "allergenCodes": [
+        "A",
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 96,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 97,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 98,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 99,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 100,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 101,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 102,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 103,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 104,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 105,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 106,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 107,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 108,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 109,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 110,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 111,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 112,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 113,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 114,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 115,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 116,
+      "allergenCodes": [
+        "A",
+        "C"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 117,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 118,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 119,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 120,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 121,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 122,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 123,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 124,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 125,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 126,
+      "allergenCodes": [
+        "A",
+        "D"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 127,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 128,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 129,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 130,
+      "allergenCodes": [
+        "A"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 131,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 132,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 133,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 134,
+      "allergenCodes": [
+        "A",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 135,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 136,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 137,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 138,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 139,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 140,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 141,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 142,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 143,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 144,
+      "allergenCodes": [
+        "C"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 145,
+      "allergenCodes": [
+        "C"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 146,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 147,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 148,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 149,
+      "allergenCodes": [
+        "C",
+        "G"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 150,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 151,
+      "allergenCodes": [
+        "H"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 152,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 153,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 154,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 155,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 156,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 157,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 158,
+      "allergenCodes": [],
+      "sweetenerNotes": [
+        "phenylalaninquelle"
+      ]
+    },
+    {
+      "itemNo": 159,
+      "allergenCodes": [],
+      "sweetenerNotes": [
+        "phenylalaninquelle"
+      ]
+    },
+    {
+      "itemNo": 160,
+      "allergenCodes": [],
+      "sweetenerNotes": [
+        "phenylalaninquelle"
+      ]
+    },
+    {
+      "itemNo": 161,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 162,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 163,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 164,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 165,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 166,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 167,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 168,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 169,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 170,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 171,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 172,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 173,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 174,
+      "allergenCodes": [
+        "A",
+        "O"
+      ],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 175,
+      "allergenCodes": [],
+      "sweetenerNotes": []
+    },
+    {
+      "itemNo": 176,
+      "allergenCodes": [
+        "O"
+      ],
+      "sweetenerNotes": []
+    }
+  ]
+}
