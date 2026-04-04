@@ -15,7 +15,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between md:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center" aria-label="Pizzeria Da Luca Startseite">
-            <Logo size="md" />
+            <Logo size="sm" />
           </Link>
 
           {/* Desktop Navigation */}
