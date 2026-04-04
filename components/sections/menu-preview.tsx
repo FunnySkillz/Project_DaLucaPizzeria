@@ -1,66 +1,63 @@
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import { ArrowRight } from "lucide-react"
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import {
+  formatEuro,
+  getMenuCategories,
+  getMenuRepresentativeItems,
+} from "@/lib/menu-data";
 
-const menuCategories = [
-  { name: "Pizza", count: 12 },
-  { name: "Pasta", count: 6 },
-  { name: "Salate", count: 4 },
-  { name: "Getränke", count: 8 },
-]
-
-const menuItems = [
-  { name: "Margherita", category: "Pizza", price: "€11.90" },
-  { name: "Diavola", category: "Pizza", price: "€14.50" },
-  { name: "Prosciutto e Rucola", category: "Pizza", price: "€15.90" },
-  { name: "Quattro Formaggi", category: "Pizza", price: "€15.90" },
-  { name: "Carbonara", category: "Pasta", price: "€13.50" },
-  { name: "Caprese Salat", category: "Salate", price: "€9.90" },
-  { name: "Tiramisu", category: "Dessert", price: "€6.50" },
-  { name: "Aperol Spritz", category: "Getränke", price: "€7.90" },
-]
+const menuCategories = getMenuCategories();
+const menuPreviewItems = getMenuRepresentativeItems(8);
+const categoryNameById = new Map(
+  menuCategories.map((category) => [category.id, category.name] as const)
+);
 
 export function MenuPreview() {
   return (
     <section className="py-16 md:py-24">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground">
+            <h2 className="font-serif text-3xl font-bold text-foreground md:text-4xl">
               Unsere Speisekarte
             </h2>
             <p className="mt-2 text-muted-foreground">
-              Frische Zutaten, authentische Rezepte
+              Live-Überblick aus der vollständigen Menü-Datenquelle
             </p>
           </div>
-          <div className="flex flex-wrap gap-2">
-            {menuCategories.map((cat) => (
+          <div className="flex max-w-3xl flex-wrap gap-2">
+            {menuCategories.map((category) => (
               <span
-                key={cat.name}
-                className="text-xs font-medium text-muted-foreground bg-secondary px-3 py-1.5 rounded-full"
+                key={category.id}
+                className="rounded-full bg-secondary px-3 py-1.5 text-xs font-medium text-muted-foreground"
               >
-                {cat.name} ({cat.count})
+                {category.name} ({category.itemCount})
               </span>
             ))}
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {menuItems.map((item) => (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {menuPreviewItems.map((item) => (
             <div
-              key={item.name}
-              className="flex items-center justify-between p-4 bg-card rounded-lg border border-border hover:border-primary/30 transition-colors"
+              key={item.itemNo}
+              className="flex items-center justify-between rounded-lg border border-border bg-card p-4 transition-colors hover:border-primary/30"
             >
-              <div>
-                <h3 className="font-medium text-foreground">{item.name}</h3>
-                <p className="text-xs text-muted-foreground">{item.category}</p>
+              <div className="min-w-0">
+                <h3 className="truncate font-medium text-foreground">{item.name}</h3>
+                <p className="text-xs text-muted-foreground">
+                  {categoryNameById.get(item.categoryId)}
+                </p>
               </div>
-              <span className="text-primary font-semibold">{item.price}</span>
+              <span className="shrink-0 text-sm font-semibold text-primary">
+                {formatEuro(item.priceCents)}
+              </span>
             </div>
           ))}
         </div>
 
-        <div className="text-center mt-10">
+        <div className="mt-10 text-center">
           <Button size="lg" asChild>
             <Link href="/menu" className="flex items-center gap-2">
               <span>Zur Speisekarte</span>
@@ -70,5 +67,5 @@ export function MenuPreview() {
         </div>
       </div>
     </section>
-  )
+  );
 }
