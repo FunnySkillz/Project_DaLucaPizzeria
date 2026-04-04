@@ -1,4 +1,5 @@
 import snapshotJson from "@/data/menu-snapshot.json";
+import allergenOverridesJson from "@/data/menu-allergen-overrides.json";
 
 export type MenuImageKey =
   | "salads"
@@ -16,6 +17,24 @@ export type MenuImageKey =
   | "soft-drinks"
   | "alcoholic-drinks"
   | "generic";
+
+export type AllergenCode =
+  | "A"
+  | "B"
+  | "C"
+  | "D"
+  | "E"
+  | "F"
+  | "G"
+  | "H"
+  | "L"
+  | "M"
+  | "N"
+  | "O"
+  | "P"
+  | "R";
+
+export type SweetenerNote = "phenylalaninquelle" | "abfuehrend";
 
 export interface MenuCategory {
   id: string;
@@ -38,13 +57,18 @@ export interface MenuOptionGroup {
   options: MenuOption[];
 }
 
-export interface MenuItem {
+interface MenuItemBase {
   itemNo: number;
   name: string;
   ingredients: string;
   priceCents: number;
   categoryId: string;
   optionGroupIds: string[];
+}
+
+export interface MenuItem extends MenuItemBase {
+  allergenCodes: AllergenCode[];
+  sweetenerNotes: SweetenerNote[];
 }
 
 export interface MenuSnapshot {
@@ -61,10 +85,30 @@ export interface MenuSnapshot {
   };
   categories: MenuCategory[];
   optionGroups: MenuOptionGroup[];
-  items: MenuItem[];
+  items: MenuItemBase[];
+}
+
+interface MenuAllergenOverrideItem {
+  itemNo: number;
+  allergenCodes: AllergenCode[];
+  sweetenerNotes: SweetenerNote[];
+}
+
+interface MenuAllergenOverrides {
+  version: number;
+  standDerQuelle: string;
+  reviewedOn: string;
+  items: MenuAllergenOverrideItem[];
+}
+
+export interface AllergenLegendItem {
+  code: AllergenCode;
+  title: string;
+  anchorId: string;
 }
 
 const menuSnapshot = snapshotJson as MenuSnapshot;
+const allergenOverrides = allergenOverridesJson as MenuAllergenOverrides;
 
 const categoryImageMap: Record<MenuImageKey, string> = {
   salads: "/images/salad-caprese.jpg",
@@ -84,10 +128,43 @@ const categoryImageMap: Record<MenuImageKey, string> = {
   generic: "/placeholder.jpg",
 };
 
+const allergenLegend: AllergenLegendItem[] = [
+  { code: "A", title: "glutenhaltiges Getreide", anchorId: "allergen-code-a" },
+  { code: "B", title: "Krebstiere", anchorId: "allergen-code-b" },
+  { code: "C", title: "Ei", anchorId: "allergen-code-c" },
+  { code: "D", title: "Fisch", anchorId: "allergen-code-d" },
+  { code: "E", title: "Erdnuss", anchorId: "allergen-code-e" },
+  { code: "F", title: "Soja", anchorId: "allergen-code-f" },
+  { code: "G", title: "Milch oder Laktose", anchorId: "allergen-code-g" },
+  { code: "H", title: "Schalenfruechte", anchorId: "allergen-code-h" },
+  { code: "L", title: "Sellerie", anchorId: "allergen-code-l" },
+  { code: "M", title: "Senf", anchorId: "allergen-code-m" },
+  { code: "N", title: "Sesam", anchorId: "allergen-code-n" },
+  { code: "O", title: "Sulfite", anchorId: "allergen-code-o" },
+  { code: "P", title: "Lupinen", anchorId: "allergen-code-p" },
+  { code: "R", title: "Weichtiere", anchorId: "allergen-code-r" },
+];
+
+const allergenLegendByCode = new Map(allergenLegend.map((entry) => [entry.code, entry] as const));
+const allergenOverrideByItemNo = new Map(
+  allergenOverrides.items.map((entry) => [entry.itemNo, entry] as const)
+);
+
 const categories = [...menuSnapshot.categories].sort(
   (left, right) => left.order - right.order
 );
-const items = [...menuSnapshot.items].sort((left, right) => left.itemNo - right.itemNo);
+
+const items = [...menuSnapshot.items]
+  .sort((left, right) => left.itemNo - right.itemNo)
+  .map((item) => {
+    const override = allergenOverrideByItemNo.get(item.itemNo);
+    return {
+      ...item,
+      allergenCodes: override?.allergenCodes ?? [],
+      sweetenerNotes: override?.sweetenerNotes ?? [],
+    } satisfies MenuItem;
+  });
+
 const optionGroupById = new Map(
   menuSnapshot.optionGroups.map((group) => [group.id, group] as const)
 );
@@ -122,6 +199,8 @@ export function getMenuStats() {
     categoryCount: categories.length,
     itemCount: items.length,
     optionGroupCount: optionGroupById.size,
+    standDerAllergenQuelle: allergenOverrides.standDerQuelle,
+    allergenReviewedOn: allergenOverrides.reviewedOn,
   };
 }
 
@@ -130,7 +209,7 @@ export function getMenuCategoryImageSrc(imageKey: MenuImageKey): string {
 }
 
 export function getMenuRepresentativeItems(limit = 8): MenuItem[] {
-  const picked = [];
+  const picked: MenuItem[] = [];
   const pickedItemNos = new Set<number>();
 
   for (const category of categories) {
@@ -161,6 +240,22 @@ export function getMenuRepresentativeItems(limit = 8): MenuItem[] {
   }
 
   return picked;
+}
+
+export function getAllergenLegend(): AllergenLegendItem[] {
+  return allergenLegend;
+}
+
+export function getItemAllergenCodes(itemNo: number): AllergenCode[] {
+  return allergenOverrideByItemNo.get(itemNo)?.allergenCodes ?? [];
+}
+
+export function getItemSweetenerNotes(itemNo: number): SweetenerNote[] {
+  return allergenOverrideByItemNo.get(itemNo)?.sweetenerNotes ?? [];
+}
+
+export function getAllergenByCode(code: AllergenCode): AllergenLegendItem | undefined {
+  return allergenLegendByCode.get(code);
 }
 
 export function formatEuro(cents: number): string {
