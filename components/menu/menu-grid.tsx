@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import {
   formatEuro,
   formatEuroDelta,
+  getAllergenByCode,
   getMenuCategories,
   getMenuCategoryImageSrc,
   getMenuItemsByCategory,
@@ -237,6 +238,12 @@ export function MenuGrid() {
               <div className="grid gap-4">
                 {section.items.map((item, itemIndex) => {
                   const optionGroups = getMenuOptionGroupsByIds(item.optionGroupIds);
+                  const allergenLegendEntries = item.allergenCodes
+                    .map((code) => getAllergenByCode(code))
+                    .filter(
+                      (entry): entry is NonNullable<ReturnType<typeof getAllergenByCode>> =>
+                        Boolean(entry)
+                    );
 
                   return (
                     <article
@@ -269,6 +276,46 @@ export function MenuGrid() {
                         <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                           {item.ingredients || "Zutaten auf Anfrage"}
                         </p>
+                      </div>
+
+                      <div className="mt-3 rounded-lg border border-border/60 bg-background/40 p-3">
+                        <p className="text-xs font-semibold uppercase tracking-wide text-foreground/90">
+                          Allergene (Codex)
+                        </p>
+                        {allergenLegendEntries.length > 0 ? (
+                          <div className="mt-2 flex flex-wrap gap-2">
+                            {allergenLegendEntries.map((entry) => (
+                              <a
+                                key={`${item.itemNo}-${entry.code}`}
+                                href={`#${entry.anchorId}`}
+                                className="inline-flex items-center gap-1 rounded-full border border-primary/45 bg-primary/15 px-2.5 py-1 text-xs font-semibold text-primary transition hover:bg-primary/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
+                                aria-label={`Allergen ${entry.code}: ${entry.title}`}
+                              >
+                                <span>{entry.code}</span>
+                                <span className="text-[11px] text-foreground/80">{entry.title}</span>
+                              </a>
+                            ))}
+                          </div>
+                        ) : (
+                          <p className="mt-1 text-sm text-muted-foreground">
+                            Keine kennzeichnungspflichtigen Allergene erfasst.
+                          </p>
+                        )}
+
+                        {item.sweetenerNotes.length > 0 && (
+                          <div className="mt-2 flex flex-wrap gap-2">
+                            {item.sweetenerNotes.map((note) => (
+                              <span
+                                key={`${item.itemNo}-${note}`}
+                                className="inline-flex rounded-full border border-border/70 bg-secondary/35 px-2.5 py-1 text-[11px] font-medium text-foreground/85"
+                              >
+                                {note === "phenylalaninquelle"
+                                  ? "Enthält eine Phenylalaninquelle"
+                                  : "Kann bei übermäßigem Verzehr abführend wirken"}
+                              </span>
+                            ))}
+                          </div>
+                        )}
                       </div>
 
                       {optionGroups.length > 0 && (
