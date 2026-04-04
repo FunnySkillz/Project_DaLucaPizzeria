@@ -10,7 +10,7 @@ export function Footer() {
           {/* Brand */}
           <div>
             <Link href="/" className="mb-4 inline-flex" aria-label="Pizzeria Da Luca Startseite">
-              <Logo size="lg" />
+              <Logo size="md" />
             </Link>
             <p className="text-sm leading-relaxed text-muted-foreground">
               Authentische neapolitanische Pizza mit Leidenschaft gemacht in Linz, Österreich.
@@ -40,6 +40,12 @@ export function Footer() {
                 className="text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 Lieferinfo
+              </Link>
+              <Link
+                href="/impressum"
+                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              >
+                Impressum & AGB
               </Link>
             </nav>
           </div>
